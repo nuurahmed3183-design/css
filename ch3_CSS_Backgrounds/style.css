@@ -1,0 +1,40 @@
+body{
+    background-color: rgb(224, 232, 239);
+}
+
+.header1{
+    background-color: rgb(55, 55, 235);
+    color: white;
+    text-align: center;
+    border-radius: 20px;
+    text-shadow: 12px ;
+    
+}
+p{
+    background-color: antiquewhite;
+    font-family: 'Times New Roman', Times, serif;
+    text-transform: lowercase;
+    color: blue;
+   
+}
+div{
+    background-color: rgb(237, 228, 228);
+    border-radius: 12px;
+    border: solid blue;
+    white: 10px;
+    margin-top: 12px;
+    text-box: center;
+   
+    
+    
+}
+.par {
+     width: 600px;
+     margin-left: 25%;
+     text-shadow: 23px;
+
+}
+div p {
+    border-radius: 12px;
+    
+}

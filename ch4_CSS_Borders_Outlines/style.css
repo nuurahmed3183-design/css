@@ -1,0 +1,15 @@
+p{
+    border: solid blue;
+    border-top-color: rebeccapurple;
+    border-bottom-color: red;
+    text-align: left;
+    width: 200px;
+    height: 200px;
+    display: inline-block;
+    margin: 12px;
+
+}
+h1{
+    color: blue;
+    text-align: center;
+}

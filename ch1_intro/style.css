@@ -1,0 +1,24 @@
+  h1{
+            color: rgb(224, 19, 19);
+            text-transform: lowercase;
+            text-align: center;
+            
+        }
+    h2 {
+        text-align: center;
+        background-color: black;
+        color: aliceblue;
+        border-radius: 15px;
+    }  
+    /*wacxaan ku hagaajiyeye qaybta pargraphka */
+    p{
+        background-color: rgb(10, 169, 21);
+        text-align:justify;
+        font-style: normal;
+        font-family: Arial;
+        color: rgb(7, 14, 198);
+        box-shadow: 21px;
+        border-radius: 2px;
+        
+    
+    } 

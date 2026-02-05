@@ -1,0 +1,31 @@
+.A {
+    background-color: rgb(43, 106, 231);
+    border: solid;
+    color: blue;
+    border-radius: 21px 12px 0px 0px;
+    width: 300px;
+    height: 300px;
+    display: inline-block;
+    gap: 200px;
+}
+.B {
+    background-color: rgb(43, 231, 118);
+    
+    color: rgb(217, 211, 23);
+    border-radius: 21px 12px 0px 0px;
+    width: 300px;
+    height: 300px;
+    display: inline-block;
+    gap: 200px;
+    border: solid;
+}
+.C {
+    background-color: rgb(188, 33, 235);
+    border: solid;
+    color: #7e4747;
+    border-radius: 21px 12px 0px 0px;
+    width: 300px;
+    height: 300px;
+    display: inline-block;
+    gap: 200px;
+}

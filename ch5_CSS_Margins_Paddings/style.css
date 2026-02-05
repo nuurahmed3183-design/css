@@ -1,0 +1,15 @@
+div{
+    background-color: rgb(31, 18, 2);
+    color: yellow;
+    border: solid rgb(236, 17, 17);
+    margin-top: 100px;
+    margin-left: 25px;
+    margin-right: 25px;
+    padding: 12px;
+    
+}
+h1 {
+    color: blue;
+    text-align: center;
+    text-shadow: 30px black 12px 12px 12px;
+}
